@@ -1,0 +1,151 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    min-height:100vh;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#00df9a;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00df9a;
+}
+
+.btn{
+    background:#00df9a;
+    color:#000;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    opacity:0.85;
+}
+
+.btn-dark{
+    background:white;
+    color:black;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:30px;
+    margin-left:10px;
+    font-weight:bold;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+}
+
+.content{
+    max-width:600px;
+}
+
+.content h3{
+    color:#00df9a;
+    margin-bottom:15px;
+}
+
+.content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.content h1 span{
+    color:#00df9a;
+}
+
+.content p{
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.image img{
+    width:500px;
+    border-radius:20px;
+    box-shadow:0 0 30px rgba(0,223,154,0.3);
+}
+
+.about,
+.projects,
+.services,
+.contact{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.about h2,
+.projects h2,
+.services h2,
+.contact h2{
+    font-size:40px;
+    color:#00df9a;
+    margin-bottom:20px;
+}
+
+.project-container,
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#020617;
+}
